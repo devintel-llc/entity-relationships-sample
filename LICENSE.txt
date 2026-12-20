@@ -1,0 +1,41 @@
+FREE SAMPLE TERMS
+These sample files are provided by Devintel LLC so you can evaluate DevIntel Entity Relationships.
+Your use of them is governed by the DevIntel Data License: https://devintel.io/data-license
+Keep this file with the data.
+
+DATA NOTICE
+Entity Relationships, DevIntel (Devintel LLC) - https://devintel.io
+
+These files link places in DevIntel POI Data to the companies behind them:
+the brand each place trades under, the legal entity registered at the place,
+its parent, its ultimate parent and, where that company is listed, its
+ticker. They were compiled by Devintel LLC from open and public sources.
+DevIntel modified the data: places were linked to brands and legal entities,
+and brands and legal entities to their owners, then compiled into one table.
+
+Parts of the data are made available under the Community Data License
+Agreement - Permissive, Version 2.0. The text of that agreement is at
+https://cdla.dev/permissive-2-0/.
+
+Contains public sector information licensed under the Open Government
+Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+The place columns (entity_id, entity_name, entity_type, status, city, state,
+iso_country_code) come from DevIntel POI Data. The POI Data notice applies
+to them:
+https://shop.devintel.io/api/datasets/poi-data/licenses.txt
+
+Company and brand names identify the companies and brands the places belong
+to. They are the property of their owners, and their use here implies no
+partnership with or endorsement by those companies.
+
+Your rights to use the data are set out in the agreement under which you
+received it (the DevIntel license terms, or the agreement you signed with
+Devintel LLC).
+
+THE DATA IS PROVIDED ON AN "AS IS" BASIS, WITHOUT REPRESENTATIONS, WARRANTIES
+OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT
+LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT,
+MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+Questions: info@devintel.io

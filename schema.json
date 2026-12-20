@@ -1,0 +1,124 @@
+{
+  "fields": [
+    {
+      "name": "entity_id",
+      "description": "POI Data place id; joins to POI Data",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "entity_name",
+      "description": "Place name, as in POI Data",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "entity_type",
+      "description": "Place category, as in POI Data",
+      "fill_pct_full_dataset": "99.4"
+    },
+    {
+      "name": "status",
+      "description": "Active or Inactive, as in POI Data",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "city",
+      "description": "City, as in POI Data",
+      "fill_pct_full_dataset": "92.8"
+    },
+    {
+      "name": "state",
+      "description": "State or region, as in POI Data",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "iso_country_code",
+      "description": "Country (ISO 3166-1 alpha-3), as in POI Data",
+      "fill_pct_full_dataset": "100.0"
+    },
+    {
+      "name": "brand_id",
+      "description": "Id of the brand the place trades under, the same on every place of that brand",
+      "fill_pct_full_dataset": "90.7"
+    },
+    {
+      "name": "brand_name",
+      "description": "Brand name",
+      "fill_pct_full_dataset": "89.9"
+    },
+    {
+      "name": "operator_lei",
+      "description": "LEI of the legal entity registered at this place (for a franchise, the franchisee), where it has one",
+      "fill_pct_full_dataset": "10.1"
+    },
+    {
+      "name": "operator_name",
+      "description": "Legal name of the entity that operates this place",
+      "fill_pct_full_dataset": "11.4"
+    },
+    {
+      "name": "operator_country",
+      "description": "Legal jurisdiction country of the operator (ISO 3166-1 alpha-2)",
+      "fill_pct_full_dataset": "10.1"
+    },
+    {
+      "name": "parent_name",
+      "description": "Direct parent: the brand's owner, or the operator's direct accounting parent",
+      "fill_pct_full_dataset": "39.3"
+    },
+    {
+      "name": "parent_lei",
+      "description": "LEI of the direct parent, where known",
+      "fill_pct_full_dataset": "24.7"
+    },
+    {
+      "name": "ultimate_parent_name",
+      "description": "Top of the ownership chain (for a franchise, the brand's owner)",
+      "fill_pct_full_dataset": "99.7"
+    },
+    {
+      "name": "ultimate_parent_lei",
+      "description": "LEI of the ultimate parent, where known",
+      "fill_pct_full_dataset": "54.6"
+    },
+    {
+      "name": "ultimate_parent_country",
+      "description": "Legal jurisdiction country of the ultimate parent (ISO 3166-1 alpha-2), where known",
+      "fill_pct_full_dataset": "54.8"
+    },
+    {
+      "name": "listed_company",
+      "description": "Nearest company in the chain listed on a stock exchange",
+      "fill_pct_full_dataset": "44.8"
+    },
+    {
+      "name": "ticker",
+      "description": "Ticker of the listed company",
+      "fill_pct_full_dataset": "44.2"
+    },
+    {
+      "name": "exchange",
+      "description": "Exchange of the listed company",
+      "fill_pct_full_dataset": "44.8"
+    },
+    {
+      "name": "cik",
+      "description": "SEC CIK of the listed company, where it files with the SEC",
+      "fill_pct_full_dataset": "25.9"
+    },
+    {
+      "name": "brand_link",
+      "description": "How the brand was found: brand_id (record carries the brand id), brand_name (record carries a brand name, matched in the country) or place_name (place name is a name the brand's places use in the country)",
+      "fill_pct_full_dataset": "90.7"
+    },
+    {
+      "name": "operator_link",
+      "description": "How the operator was found: register_number, company_record, legal_name, franchise_record (named as the brand's franchisee at this address) or provider_record (enrolled care provider at this address)",
+      "fill_pct_full_dataset": "11.4"
+    },
+    {
+      "name": "link_confidence",
+      "description": "high: exact ids only; medium: at least one name match",
+      "fill_pct_full_dataset": "100.0"
+    }
+  ]
+}

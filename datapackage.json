@@ -1,0 +1,160 @@
+{
+  "name": "devintel-entity-relationships-sample",
+  "title": "Entity Relationships Sample: 100 Places Linked to Brand, Owner, Parent and Ticker",
+  "homepage": "https://devintel.io/entity-relationships",
+  "keywords": [
+    "corporate ownership data",
+    "brand to parent company",
+    "ultimate parent",
+    "LEI",
+    "ticker mapping",
+    "places"
+  ],
+  "licenses": [
+    {
+      "name": "DevIntel-Data-License",
+      "path": "https://devintel.io/data-license",
+      "title": "DevIntel Data License (free sample for evaluation)"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "DevIntel (Devintel LLC)",
+      "path": "https://devintel.io",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "entity-relationships-sample",
+      "path": "data/entity_relationships_sample.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "entity_id",
+            "type": "string",
+            "description": "POI Data place id; joins to POI Data"
+          },
+          {
+            "name": "entity_name",
+            "type": "string",
+            "description": "Place name, as in POI Data"
+          },
+          {
+            "name": "entity_type",
+            "type": "string",
+            "description": "Place category, as in POI Data"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Active or Inactive, as in POI Data"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City, as in POI Data"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State or region, as in POI Data"
+          },
+          {
+            "name": "iso_country_code",
+            "type": "string",
+            "description": "Country (ISO 3166-1 alpha-3), as in POI Data"
+          },
+          {
+            "name": "brand_id",
+            "type": "string",
+            "description": "Id of the brand the place trades under, the same on every place of that brand"
+          },
+          {
+            "name": "brand_name",
+            "type": "string",
+            "description": "Brand name"
+          },
+          {
+            "name": "operator_lei",
+            "type": "string",
+            "description": "LEI of the legal entity registered at this place (for a franchise, the franchisee), where it has one"
+          },
+          {
+            "name": "operator_name",
+            "type": "string",
+            "description": "Legal name of the entity that operates this place"
+          },
+          {
+            "name": "operator_country",
+            "type": "string",
+            "description": "Legal jurisdiction country of the operator (ISO 3166-1 alpha-2)"
+          },
+          {
+            "name": "parent_name",
+            "type": "string",
+            "description": "Direct parent: the brand's owner, or the operator's direct accounting parent"
+          },
+          {
+            "name": "parent_lei",
+            "type": "string",
+            "description": "LEI of the direct parent, where known"
+          },
+          {
+            "name": "ultimate_parent_name",
+            "type": "string",
+            "description": "Top of the ownership chain (for a franchise, the brand's owner)"
+          },
+          {
+            "name": "ultimate_parent_lei",
+            "type": "string",
+            "description": "LEI of the ultimate parent, where known"
+          },
+          {
+            "name": "ultimate_parent_country",
+            "type": "string",
+            "description": "Legal jurisdiction country of the ultimate parent (ISO 3166-1 alpha-2), where known"
+          },
+          {
+            "name": "listed_company",
+            "type": "string",
+            "description": "Nearest company in the chain listed on a stock exchange"
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Ticker of the listed company"
+          },
+          {
+            "name": "exchange",
+            "type": "string",
+            "description": "Exchange of the listed company"
+          },
+          {
+            "name": "cik",
+            "type": "string",
+            "description": "SEC CIK of the listed company, where it files with the SEC"
+          },
+          {
+            "name": "brand_link",
+            "type": "string",
+            "description": "How the brand was found: brand_id (record carries the brand id), brand_name (record carries a brand name, matched in the country) or place_name (place name is a name the brand's places use in the country)"
+          },
+          {
+            "name": "operator_link",
+            "type": "string",
+            "description": "How the operator was found: register_number, company_record, legal_name, franchise_record (named as the brand's franchisee at this address) or provider_record (enrolled care provider at this address)"
+          },
+          {
+            "name": "link_confidence",
+            "type": "string",
+            "description": "high: exact ids only; medium: at least one name match"
+          }
+        ]
+      }
+    }
+  ]
+}
